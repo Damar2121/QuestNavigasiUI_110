@@ -67,7 +67,10 @@ fun FormIsian(
                 jenisK.forEach{
                     item->
                     Row(verticalAlignment = Alignment.CenterVertically){
-                        RadioButton()
+                        RadioButton(
+                            selected = false,
+                            onClick = {item}
+                        )
                     }
                 }
             }
