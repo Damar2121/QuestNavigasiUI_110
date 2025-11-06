@@ -5,6 +5,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
+import androidx.compose.material3.DividerDefaults.Thickness
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.OutlinedTextField
@@ -48,7 +49,7 @@ fun FormIsian(
         IsiRuang ->
         Column(modifier = Modifier.padding(paddingValues = IsiRuang),
             verticalArrangement = Arrangement.Top,
-            HorizontalAlignment = Alignment.CenterHorizontally
+            horizontalAlignment = Alignment.CenterHorizontally
         ){
             OutlinedTextField(
                 value = " ",
